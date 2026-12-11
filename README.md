@@ -19,7 +19,7 @@ Open `index.html` in a browser. No packages, server or network access are requir
 
 ## Shear sequence
 
-The top scene is a schematic rendering, not molecular dynamics or original research data. The white dot marks a pre-existing dislocation, copper shows the wake, and opposite arrows mark applied shear. The three stages show the moving defect, the phason wall it leaves behind, and the widening of that wall in the higher-temperature scenario. The Penrose rhombi are generated from five grid families and deformed by an illustrative display rule, not used as an atomistic lattice. Frame timing, motion and width are not measured quantities; no melting is demonstrated.
+The top scene is a schematic rendering, not molecular dynamics or original research data. The white dot marks a pre-existing dislocation, the blue trail shows the wake, and opposite arrows mark applied shear. The three stages show the moving defect, the phason wall it leaves behind, and the widening of that wall in the higher-temperature scenario. The Penrose rhombi are generated from five grid families and deformed by an illustrative display rule, not used as an atomistic lattice. Frame timing, motion and width are not measured quantities; no melting is demonstrated.
 
 Visual reference: [Mikulla, Gumbsch and Trebin, figures 1, 3 and 4](https://arxiv.org/pdf/cond-mat/9708102#page=4). The paper by Krdzalic, Brunelli and Trebin describes the widening under shear.
 

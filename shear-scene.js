@@ -28,7 +28,7 @@
   $("shear-guides").setAttribute("opacity",String(.65*wide));
   for(const a of tiles){
    const h=height(a.x),inWake=h>0&&Math.abs(a.y-M)<h+4;
-   a.el.setAttribute("fill",inWake?"#90614c":a.fill);
+   a.el.setAttribute("fill",inWake?"#4469ac":a.fill);
    a.el.setAttribute("points",a.vertices.map(([x,y])=>{
     const f=Math.tanh((M-y)/27),spread=height(x);
     const local=spread>0?Math.exp(-((y-M)**2)/Math.max(10,spread**2))*(spread/36):0;

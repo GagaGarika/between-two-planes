@@ -4,7 +4,7 @@
  const ns="http://www.w3.org/2000/svg";
  const normals=Array.from({length:5},(_,i)=>[Math.cos(2*Math.PI*i/5),Math.sin(2*Math.PI*i/5)]);
  const gamma=[.11,.27,-.32,.08,-.14];
- const drawn=document.createDocumentFragment(),fills=["#244454","#264d54","#306866","#397b6f","#2b5b62"];
+ const drawn=document.createDocumentFragment(),fills=["#25334c","#2b3c58","#34476a","#3c5681","#304262"];
  const project=k=>k.reduce(([x,y],v,j)=>[x+v*normals[j][0],y+v*normals[j][1]],[0,0]);
  const size=19,limit=28;
  for(let a=0;a<5;a++)for(let b=a+1;b<5;b++){

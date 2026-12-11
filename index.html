@@ -1,24 +1,24 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Between Two Planes | Quasicrystal Research Demo</title>
 <style>
-*{box-sizing:border-box}body{margin:0;color:#e5eee9;background:#101b25;font:16px/1.5 system-ui,sans-serif}main{max-width:1120px;padding:48px clamp(18px,4vw,48px);margin:auto}h1{font-size:clamp(38px,7vw,72px);line-height:1;margin:0 0 16px;letter-spacing:-.055em}h2{font-size:18px;margin:0 0 9px}p{margin:0 0 12px}.eyebrow{letter-spacing:.13em;color:#82e6bd;text-transform:uppercase;font-size:12px;font-weight:700;margin-bottom:12px}.lead{max-width:60ch;color:#bacdc7}.panel{background:#152531;border:1px solid #355046;border-radius:12px;padding:16px;min-width:0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.controls{display:flex;align-items:end;gap:16px;flex-wrap:wrap;margin:20px 0}.controls label{display:grid;flex:1 1 200px;gap:5px}input{width:100%;accent-color:#82e6bd}button{font:inherit;font-weight:700;padding:8px 18px;border:0;border-radius:6px;color:#0c1a21;background:#82e6bd;cursor:pointer}button:focus-visible,input:focus-visible{outline:2px solid white;outline-offset:3px}canvas{width:100%;height:auto;display:block}.note{font-size:14px;color:#bacdc7}a{color:#93e5c4}footer{margin-top:22px;border-top:1px solid #355046;padding-top:16px}output{color:#82e6bd}@media(max-width:780px){.grid{grid-template-columns:1fr}}
-.quasi-panel{margin:22px 0 18px;border:1px solid #355046;border-radius:12px;overflow:hidden;background:#152531}.quasi-panel svg{display:block;width:100%;height:auto}.quasi-panel figcaption{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 14px;color:#bacdc7;font-size:14px}.quasi-panel figcaption span{flex:1 1 270px}.quasi-panel .outline{background:transparent;color:#9ceac8;border:1px solid #547767;font-size:13px}.schematic-planes{visibility:hidden}.show-planes .schematic-planes{visibility:visible}.scene-controls{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;padding:14px}.scene-controls label{flex:1 1 190px;font-size:14px}.scene-controls output{float:right}.scene-controls input{display:block}.scene-stage{flex:1 0 100%;display:grid;gap:3px}.scene-stage strong{color:#fae3c3}.scene-stage span{color:#e5eee9}.diffusion{margin-top:32px}.quasi-panel{border-color:#476658}.theory{margin-top:32px}.theory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0}.theory article{padding:15px 16px;border:1px solid #355046;border-radius:10px;background:#152531}.theory h3{margin:0 0 8px;font-size:16px;color:#a6e8cf}.theory article p{margin:0;color:#d4e4dd;font-size:15px}@media(max-width:780px){.theory-grid{grid-template-columns:1fr}}</style></head>
+*{box-sizing:border-box}body{margin:0;color:#f5f7fa;background:#000000;font:16px/1.5 system-ui,sans-serif}main{max-width:1120px;padding:48px clamp(18px,4vw,48px);margin:auto}h1{font-size:clamp(38px,7vw,72px);line-height:1;margin:0 0 16px;letter-spacing:-.055em}h2{font-size:18px;margin:0 0 9px}p{margin:0 0 12px}.eyebrow{letter-spacing:.13em;color:#9db9ff;text-transform:uppercase;font-size:12px;font-weight:700;margin-bottom:12px}.lead{max-width:60ch;color:#b5bac4}.panel{background:#111214;border:1px solid #3a3d44;border-radius:12px;padding:16px;min-width:0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.controls{display:flex;align-items:end;gap:16px;flex-wrap:wrap;margin:20px 0}.controls label{display:grid;flex:1 1 200px;gap:5px}input{width:100%;accent-color:#9db9ff}button{font:inherit;font-weight:700;padding:8px 18px;border:0;border-radius:6px;color:#08090b;background:#9db9ff;cursor:pointer}button:focus-visible,input:focus-visible{outline:2px solid white;outline-offset:3px}canvas{width:100%;height:auto;display:block}.note{font-size:14px;color:#b5bac4}a{color:#9db9ff}footer{margin-top:22px;border-top:1px solid #3a3d44;padding-top:16px}output{color:#9db9ff}@media(max-width:780px){.grid{grid-template-columns:1fr}}
+.quasi-panel{margin:22px 0 18px;border:1px solid #3a3d44;border-radius:12px;overflow:hidden;background:#111214}.quasi-panel svg{display:block;width:100%;height:auto}.quasi-panel figcaption{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 14px;color:#b5bac4;font-size:14px}.quasi-panel figcaption span{flex:1 1 270px}.quasi-panel .outline{background:transparent;color:#adc5ff;border:1px solid #536382;font-size:13px}.schematic-planes{visibility:hidden}.show-planes .schematic-planes{visibility:visible}.scene-controls{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;padding:14px}.scene-controls label{flex:1 1 190px;font-size:14px}.scene-controls output{float:right}.scene-controls input{display:block}.scene-stage{flex:1 0 100%;display:grid;gap:3px}.scene-stage strong{color:#d3deff}.scene-stage span{color:#f5f7fa}.diffusion{margin-top:32px}.quasi-panel{border-color:#454a55}.theory{margin-top:32px}.theory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0}.theory article{padding:15px 16px;border:1px solid #3a3d44;border-radius:10px;background:#111214}.theory h3{margin:0 0 8px;font-size:16px;color:#b2c8ff}.theory article p{margin:0;color:#d3d8e0;font-size:15px}@media(max-width:780px){.theory-grid{grid-template-columns:1fr}}</style></head>
 <body><main><p class="eyebrow">Physics · Interactive model · v0.4</p>
 <h1>Between Two Planes</h1>
 <p class="lead">What does a moving defect leave behind in a quasicrystal? Follow it under shear, then watch the narrow wake become a broader glide zone.</p>
 <figure class="quasi-panel" aria-labelledby="quasi-caption">
 <svg id="quasi-figure" viewBox="0 0 1000 290" role="img" aria-labelledby="quasi-title quasi-desc">
 <title id="quasi-title">Schematic: a dislocation leaves a widening wake</title>
-<desc id="quasi-desc">A Penrose tile background shows a marked defect moving along the middle. Opposing arrows show shear and a copper trail illustrates the rearranged region that grows behind the defect.</desc>
-<defs><marker id="load-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#91ebc9"></path></marker></defs>
-<rect width="1000" height="290" fill="#162a36"></rect>
-<g id="quasi-tiles" stroke="#132833" stroke-width="1"></g>
-<path id="shear-guides" d="M0 106H1000 M0 184H1000" fill="none" stroke="#f7d8a1" stroke-width="1.5" stroke-dasharray="8 8" opacity="0"></path>
-<polygon id="shear-wake" fill="#d18455" opacity="0"></polygon>
-<g id="shear-load" stroke="#91ebc9" stroke-width="5" fill="none" marker-end="url(#load-head)">
+<desc id="quasi-desc">A Penrose tile background shows a marked defect moving along the middle. Opposing arrows show shear and a blue trail illustrates the rearranged region that grows behind the defect.</desc>
+<defs><marker id="load-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#b2c8ff"></path></marker></defs>
+<rect width="1000" height="290" fill="#151922"></rect>
+<g id="quasi-tiles" stroke="#161a23" stroke-width="1"></g>
+<path id="shear-guides" d="M0 106H1000 M0 184H1000" fill="none" stroke="#d3deff" stroke-width="1.5" stroke-dasharray="8 8" opacity="0"></path>
+<polygon id="shear-wake" fill="#4879f0" opacity="0"></polygon>
+<g id="shear-load" stroke="#b2c8ff" stroke-width="5" fill="none" marker-end="url(#load-head)">
 <path d="M38 31H152"></path><path d="M152 259H38"></path>
 </g>
-<g id="shear-core"><circle r="10" fill="#101b25" stroke="#fff1d7" stroke-width="3"></circle><circle r="3" fill="#fff1d7"></circle></g>
+<g id="shear-core"><circle r="10" fill="#000000" stroke="#f5f7fa" stroke-width="3"></circle><circle r="3" fill="#f5f7fa"></circle></g>
 </svg>
 <div class="scene-controls">
 <button type="button" id="shear-play">Play sequence</button>
@@ -26,7 +26,7 @@
 </div>
 <figcaption id="quasi-caption">
 <div class="scene-stage"><strong id="shear-stage" aria-live="polite">01 Apply shear</strong><span id="shear-explain"></span></div>
-<span>White dot: dislocation. Copper: its wake. <strong>Schematic animation</strong> inspired by the published work. The Penrose tiling illustrates aperiodic order; the motion is drawn, not molecular dynamics. The animation does not show melting.</span>
+<span>White dot: dislocation. Blue trail: its wake. <strong>Schematic animation</strong> inspired by the published work. The Penrose tiling illustrates aperiodic order; the motion is drawn, not molecular dynamics. The animation does not show melting.</span>
 </figcaption>
 </figure>
 <section class="diffusion" aria-labelledby="diffusion-title">
@@ -38,8 +38,8 @@
 <label>Half-width: <output id="width-value"></output><input id="width" type="range" min="4" max="14" value="8"></label>
 <label>Time step: <output id="time-value"></output><input id="time" type="range" min="0" max="360" value="0"></label></div>
 <div class="grid">
-<section class="panel"><h2>Across the layer</h2><canvas id="profile" width="510" height="260" role="img" aria-label="Tracer count by transverse position; lines mark the reflecting boundaries"></canvas><p class="note">Mint bars: walker count per position. Dashed lines: imposed boundaries. All walkers start in the centre.</p></section>
-<section class="panel"><h2>How wide does the profile get?</h2><canvas id="curve" width="510" height="260" role="img" aria-label="RMS distance from the centre for bounded and unbounded random walks"></canvas><p class="note">Mint: bounded walk. Sand: unbounded reference. Vertical scale: RMS distance in model steps.</p></section>
+<section class="panel"><h2>Across the layer</h2><canvas id="profile" width="510" height="260" role="img" aria-label="Tracer count by transverse position; lines mark the reflecting boundaries"></canvas><p class="note">Blue bars: walker count per position. Dashed lines: imposed boundaries. All walkers start in the centre.</p></section>
+<section class="panel"><h2>How wide does the profile get?</h2><canvas id="curve" width="510" height="260" role="img" aria-label="RMS distance from the centre for bounded and unbounded random walks"></canvas><p class="note">Blue: bounded walk. Light grey: unbounded reference. Vertical scale: RMS distance in model steps.</p></section>
 </div>
 <p style="margin-top:12px" id="reading" class="note"></p>
 </section><section class="theory" aria-labelledby="theory-title">
@@ -60,9 +60,9 @@ const $=id=>document.getElementById(id);
 const N=360, L=46, R=486, T=14, B=223;
 let data, timer=null;
 function chart(id,xlabel){
- const c=$(id).getContext("2d");c.clearRect(0,0,510,260);c.strokeStyle="#64877b";c.lineWidth=1;
+ const c=$(id).getContext("2d");c.clearRect(0,0,510,260);c.strokeStyle="#627597";c.lineWidth=1;
  c.beginPath();c.moveTo(L,T);c.lineTo(L,B);c.lineTo(R,B);c.stroke();
- c.fillStyle="#bad4ca";c.font="13px system-ui";c.textAlign="center";c.fillText(xlabel,(L+R)/2,252);
+ c.fillStyle="#c6d0dd";c.font="13px system-ui";c.textAlign="center";c.fillText(xlabel,(L+R)/2,252);
  return c;
 }
 function redraw(){
@@ -71,21 +71,21 @@ function redraw(){
  $("reading").textContent="RMS distance at step "+t+": bounded "+d.bandRms.toFixed(2)+" · unbounded "+d.freeRms.toFixed(2)+" model steps.";
  let c=chart("profile","Transverse position (model steps)");
  const cx=i=>L+(i+16)*(R-L)/32, px=(R-L)/32, peak=Math.max(1,...d.dist);
- c.fillStyle="#bad4ca";c.textAlign="right";c.fillText(peak,L-5,T+12);
+ c.fillStyle="#c6d0dd";c.textAlign="right";c.fillText(peak,L-5,T+12);
  for(const i of [-16,-8,0,8,16]){c.textAlign="center";c.fillText(i,cx(i),B+15);}
- d.dist.forEach((v,i)=>{const h=v/peak*(B-T-16);c.fillStyle="#79e3b6";c.fillRect(cx(i-w)-px*.36,B-h,px*.72,h);});
- c.strokeStyle="#e8c89b";c.setLineDash([5,4]);
+ d.dist.forEach((v,i)=>{const h=v/peak*(B-T-16);c.fillStyle="#9db9ff";c.fillRect(cx(i-w)-px*.36,B-h,px*.72,h);});
+ c.strokeStyle="#e3e9f4";c.setLineDash([5,4]);
  for(const x of [cx(-w-.5),cx(w+.5)]){c.beginPath();c.moveTo(x,T);c.lineTo(x,B);c.stroke();}
  c.setLineDash([]);
  c=chart("curve","Time step");
  const mx=22;
- for(const v of [0,5,10,15,20]){const y=B-v/mx*(B-T);c.fillStyle="#bad4ca";c.textAlign="right";c.fillText(v,L-6,y+4);}
+ for(const v of [0,5,10,15,20]){const y=B-v/mx*(B-T);c.fillStyle="#c6d0dd";c.textAlign="right";c.fillText(v,L-6,y+4);}
  for(const key of ["freeRms","bandRms"]){
-  c.strokeStyle=key==="bandRms"?"#79e3b6":"#e8c89b";c.lineWidth=2.5;c.beginPath();
+  c.strokeStyle=key==="bandRms"?"#9db9ff":"#e3e9f4";c.lineWidth=2.5;c.beginPath();
   for(let i=0;i<=t;i++){const x=L+i/N*(R-L),y=B-data[i][key]/mx*(B-T);if(i)c.lineTo(x,y);else c.moveTo(x,y);}
   c.stroke();
  }
- c.fillStyle="#bad4ca";c.textAlign="center";for(const i of [0,120,240,360])c.fillText(i,L+i/N*(R-L),B+15);
+ c.fillStyle="#c6d0dd";c.textAlign="center";for(const i of [0,120,240,360])c.fillText(i,L+i/N*(R-L),B+15);
 }
 function pause(){clearInterval(timer);timer=null;$("play").textContent="Play";$("play").setAttribute("aria-label","Play simulation");}
 $("play").onclick=()=>{if(timer!==null){pause();return;}if(+$("time").value===N)$("time").value=0;
