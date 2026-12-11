@@ -9,7 +9,7 @@
  const steps=[
   ["01  Apply shear","Opposite loads act on the two sides. The marked defect is already present."],
   ["02  A defect leaves a wake","The marked dislocation glides. Local rearrangements remain behind it: the phason wall."],
-  ["03  The wake widens","In the higher-temperature scenario, rearrangements spread across the wake. The two ordered regions glide past each other along the broader layer."]
+  ["03  The wake widens","Under continued shear, rearrangements spread across the wake. The two ordered regions glide past each other along the broader layer."]
  ];
  const rail=$("shear-time"),play=$("shear-play");
  const smooth=(a,b,x)=>{const u=Math.max(0,Math.min(1,(x-a)/(b-a)));return u*u*(3-2*u);};

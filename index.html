@@ -2,8 +2,10 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Between Two Planes | Quasicrystal Research Demo</title>
 <style>
 *{box-sizing:border-box}body{margin:0;color:#f5f7fa;background:#000000;font:16px/1.5 system-ui,sans-serif}main{max-width:1120px;padding:48px clamp(18px,4vw,48px);margin:auto}h1{font-size:clamp(38px,7vw,72px);line-height:1;margin:0 0 16px;letter-spacing:-.055em}h2{font-size:18px;margin:0 0 9px}p{margin:0 0 12px}.eyebrow{letter-spacing:.13em;color:#9db9ff;text-transform:uppercase;font-size:12px;font-weight:700;margin-bottom:12px}.lead{max-width:60ch;color:#b5bac4}.panel{background:#111214;border:1px solid #3a3d44;border-radius:12px;padding:16px;min-width:0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.controls{display:flex;align-items:end;gap:16px;flex-wrap:wrap;margin:20px 0}.controls label{display:grid;flex:1 1 200px;gap:5px}input{width:100%;accent-color:#9db9ff}button{font:inherit;font-weight:700;padding:8px 18px;border:0;border-radius:6px;color:#08090b;background:#9db9ff;cursor:pointer}button:focus-visible,input:focus-visible{outline:2px solid white;outline-offset:3px}canvas{width:100%;height:auto;display:block}.note{font-size:14px;color:#b5bac4}a{color:#9db9ff}footer{margin-top:22px;border-top:1px solid #3a3d44;padding-top:16px}output{color:#9db9ff}@media(max-width:780px){.grid{grid-template-columns:1fr}}
-.quasi-panel{margin:22px 0 18px;border:1px solid #3a3d44;border-radius:12px;overflow:hidden;background:#111214}.quasi-panel svg{display:block;width:100%;height:auto}.quasi-panel figcaption{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 14px;color:#b5bac4;font-size:14px}.quasi-panel figcaption span{flex:1 1 270px}.quasi-panel .outline{background:transparent;color:#adc5ff;border:1px solid #536382;font-size:13px}.schematic-planes{visibility:hidden}.show-planes .schematic-planes{visibility:visible}.scene-controls{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;padding:14px}.scene-controls label{flex:1 1 190px;font-size:14px}.scene-controls output{float:right}.scene-controls input{display:block}.scene-stage{flex:1 0 100%;display:grid;gap:3px}.scene-stage strong{color:#d3deff}.scene-stage span{color:#f5f7fa}.diffusion{margin-top:32px}.quasi-panel{border-color:#454a55}.theory{margin-top:32px}.theory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0}.theory article{padding:15px 16px;border:1px solid #3a3d44;border-radius:10px;background:#111214}.theory h3{margin:0 0 8px;font-size:16px;color:#b2c8ff}.theory article p{margin:0;color:#d3d8e0;font-size:15px}@media(max-width:780px){.theory-grid{grid-template-columns:1fr}}</style></head>
-<body><main><p class="eyebrow">Physics · Interactive model · v0.4</p>
+.quasi-panel{margin:22px 0 18px;border:1px solid #3a3d44;border-radius:12px;overflow:hidden;background:#111214}.quasi-panel svg{display:block;width:100%;height:auto}.quasi-panel figcaption{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px 14px;color:#b5bac4;font-size:14px}.quasi-panel figcaption span{flex:1 1 270px}.quasi-panel .outline{background:transparent;color:#adc5ff;border:1px solid #536382;font-size:13px}.schematic-planes{visibility:hidden}.show-planes .schematic-planes{visibility:visible}.scene-controls{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end;padding:14px}.scene-controls label{flex:1 1 190px;font-size:14px}.scene-controls output{float:right}.scene-controls input{display:block}.scene-stage{flex:1 0 100%;display:grid;gap:3px}.scene-stage strong{color:#d3deff}.scene-stage span{color:#f5f7fa}.diffusion{margin-top:32px}.quasi-panel{border-color:#454a55}.theory{margin-top:32px}.theory-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0}.theory article{padding:15px 16px;border:1px solid #3a3d44;border-radius:10px;background:#111214}.theory h3{margin:0 0 8px;font-size:16px;color:#b2c8ff}.theory article p{margin:0;color:#d3d8e0;font-size:15px}@media(max-width:780px){.theory-grid{grid-template-columns:1fr}}
+.temp{margin:38px 0 0;border-top:1px solid #3a3d44;padding-top:24px}.temp-cards,.temp-charts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.temp-charts{grid-template-columns:repeat(2,minmax(0,1fr))}.temp-card{border:1px solid #3a3d44;border-radius:12px;background:#111214;overflow:hidden;min-width:0}.temp-card h3,.temp-card p{margin:0;padding:9px 12px}.temp-card svg,.temp-charts svg{display:block;width:100%;height:auto}.temp-card p{font-size:13px;font-variant-numeric:tabular-nums;color:#d3d8e0}.temp-charts figure{margin:0;padding:11px 12px}.temp-charts h3{margin:0;font-size:15px}.temp-key{display:flex;flex-wrap:wrap;gap:4px 16px;margin:9px 0 13px}.temp-limits{margin-top:12px;padding:12px;border:1px solid #3a3d44;border-radius:10px;font-size:14px;color:#b5bac4}.temp-limits summary{color:#d3deff;cursor:pointer}.temp-limits p{margin:9px 0 0}@media(max-width:680px){.temp-cards,.temp-charts{grid-template-columns:1fr}}
+</style></head>
+<body><main><p class="eyebrow">Physics · Interactive model · v0.5</p>
 <h1>Between Two Planes</h1>
 <p class="lead">What does a moving defect leave behind in a quasicrystal? Follow it under shear, then watch the narrow wake become a broader glide zone.</p>
 <figure class="quasi-panel" aria-labelledby="quasi-caption">
@@ -29,9 +31,26 @@
 <span>White dot: dislocation. Blue trail: its wake. <strong>Schematic animation</strong> inspired by the published work. The Penrose tiling illustrates aperiodic order; the motion is drawn, not molecular dynamics. The animation does not show melting.</span>
 </figcaption>
 </figure>
+<section class="temp" aria-labelledby="temp-title">
+<p class="eyebrow">Compare three runs</p>
+<h2 id="temp-title">Same shear rate. Three temperatures.</h2>
+<p class="note">Each panel stays at its own temperature. The same driver moves both halves in opposite directions in all three runs. Start or scrub once to compare them at the same strain.</p>
+<div class="controls"><button type="button" id="temp-play">Play comparison</button>
+<label>Applied shear strain <output id="temp-strain" for="temp-time">0.00 (normalized)</output><input id="temp-time" type="range" min="0" max="100" step="1" value="0"></label></div>
+<div class="temp-cards" id="temp-cards"></div>
+<p class="note temp-key"><span>○ Dislocation</span><span>■ Rearranged wake</span><span>┄ Plane 1 / Plane 2: imposed limits</span></p>
+<div class="temp-charts">
+<figure class="panel"><h3>Wake width vs. strain</h3><svg id="temp-width" viewBox="0 0 360 200" role="img" aria-label="Model wake width versus shear strain for three temperatures"></svg></figure>
+<figure class="panel"><h3>Shear stress vs. strain</h3><svg id="temp-stress" viewBox="0 0 360 200" role="img" aria-label="Illustrative shear stress versus shear strain for three assumed viscosities"></svg></figure>
+</div>
+<details class="temp-limits" open><summary>What comes from the paper, and what is assumed?</summary>
+<p>The <a href="https://doi.org/10.1557/PROC-643-K7.1">published study</a> reports temperature-dependent transverse diffusion, widening up to two high-interface-energy planes, and viscous glide. The browser comparison uses three uncalibrated diffusion rates and the same prescribed width limit. Faster spreading does not imply a larger final width.</p>
+<p>The lower stress in the warm panel is conditional: a simple viscoelastic model <strong>assumes lower viscosity</strong> at higher temperature. The width and stress curves are separate, not a coupled prediction. All values are dimensionless model units, not measured temperatures, molecular dynamics or evidence of melting.</p></details>
+</section>
+
 <section class="diffusion" aria-labelledby="diffusion-title">
 <p class="eyebrow">Explore the principle</p>
-<h2 id="diffusion-title">Why can the spreading level off?</h2>
+<h2 id="diffusion-title">What changes when diffusion is confined?</h2>
 <p class="note">This separate random-walk model illustrates diffusion with imposed boundaries. It does not derive the layer or its width from atomic motion.</p>
 
 <div class="controls"><button id="play" type="button" aria-label="Play diffusion model">Play</button>
@@ -54,7 +73,7 @@
 <p>Galib Krdzalic, <em>Numerische Simulation der Versetzungsbewegung in zweidimensionalen Quasikristallen</em>, Diplomarbeit, Universität Stuttgart, July 2000. <a href="https://www.fmq.uni-stuttgart.de/pdf_employees/hrtda.pdf#page=5">University bibliography, entry 66</a>.</p>
 <p>Galib Krdzalic, Marco Brunelli and Hans-Rainer Trebin, <em>Temperature Dependence of Dislocation Motion and Crack Propagation in a Two-Dimensional Binary Model Quasicrystal</em>, MRS Online Proceedings Library 643, K7.1. <a href="https://doi.org/10.1557/PROC-643-K7.1">DOI 10.1557/PROC-643-K7.1</a>.</p>
 <p class="note">The paper reports a damaged layer widening under shear by transverse diffusion and its width reaching a limit between two planes. This model isolates the idea of confinement; it does not explain where the planes come from.</p><p class="note">Schematic references: <a href="https://arxiv.org/pdf/cond-mat/9708102#page=4">Mikulla, Gumbsch and Trebin, figures 1, 3 and 4</a>. See the paper above for the report on transverse spreading under shear.</p></footer></main>
-<script src="quasicrystal.js"></script><script src="shear-scene.js"></script><script src="model.js"></script><script>
+<script src="quasicrystal.js"></script><script src="shear-scene.js"></script><script src="temperature.js"></script><script src="model.js"></script><script>
 "use strict";
 const $=id=>document.getElementById(id);
 const N=360, L=46, R=486, T=14, B=223;
